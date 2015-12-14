@@ -19,7 +19,7 @@ glyphicon - значок рядом с кнопкой
             <div class="navbar-header">
                 
                 <a class="navbar-brand topnav" href="index">AnalyzeMe</a>
-                <a href="action" type="button" class="btn btn-primary navbar-btn"><i class="glyphicon glyphicon-log-in"></i>   Try</a>
+                <a href="action" type="button" class="btn btn-primary navbar-btn"><i class="glyphicon glyphicon-log-in"></i> Button Name</a>
             </div>
 <!-- /.navbar-collapse -->
         </div>
