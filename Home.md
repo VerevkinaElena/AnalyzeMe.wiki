@@ -1,7 +1,13 @@
 ### Обычная кнопка
 
 ```cpp 
-<a href="action" class="btn btn-primary btn-lg"> <span class="network-name"> Name </span></a>
+<a href="action" class="btn btn-primary btn-lg"> <i class="glyphicon ..."></i><span class="network-name"> Name </span></a>
+```
+glyphicon - значок рядом с кнопкой
+
+### Кнопка в верхней панели 
+```cpp 
+<a href="action" type="button" class="btn btn-primary navbar-btn"><i class="glyphicon ..."></i>Name</a>
 ```
 ```cpp 
  <div class="container topnav">
