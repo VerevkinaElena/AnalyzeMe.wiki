@@ -5,7 +5,7 @@
 ```
 glyphicon - значок рядом с кнопкой
 
-### Кнопка в верхней панели 
+### Кнопка на верхней панели 
 ```cpp 
 <a href="action" type="button" class="btn btn-primary navbar-btn"><i class="glyphicon ..."></i>Name</a>
 ```
