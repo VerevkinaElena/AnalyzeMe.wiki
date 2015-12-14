@@ -1,6 +1,8 @@
 ### Создание обычной кнопки
 
-
+```cpp 
+<a href="action" class="btn btn-primary btn-lg"> <span class="network-name">   Name </span></a>
+```
 ```cpp 
  <div class="container topnav">
             <!-- Brand and toggle get grouped for better mobile display -->
