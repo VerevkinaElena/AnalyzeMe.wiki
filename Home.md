@@ -9,6 +9,23 @@ glyphicon - значок рядом с кнопкой
 ```cpp 
 <a href="action" type="button" class="btn btn-primary navbar-btn"><i class="glyphicon ..."></i>Name</a>
 ```
+
+### Верхняя панель
+<!-- Navigation -->
+    <nav class="navbar navbar-default navbar-fixed-top topnav" role="navigation">
+        <div class="container topnav">
+            <!-- Brand and toggle get grouped for better mobile display -->
+            <div class="navbar-header">
+                
+                <a class="navbar-brand topnav" href="index">AnalyzeMe</a>
+                <a href="action" type="button" class="btn btn-primary navbar-btn"><i class="glyphicon glyphicon-log-in"></i>   Try</a>
+
+
+            </div>
+<!-- /.navbar-collapse -->
+        </div>
+        <!-- /.container -->
+    </nav>
 ```cpp 
  <div class="container topnav">
             <!-- Brand and toggle get grouped for better mobile display -->
