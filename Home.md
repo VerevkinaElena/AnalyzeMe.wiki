@@ -28,5 +28,5 @@ glyphicon - значок рядом с кнопкой
 ```
 ### Текст
 ```cpp 
-<h3>A web service for data analysis</h3>
+<h3>Text</h3>
 ```
