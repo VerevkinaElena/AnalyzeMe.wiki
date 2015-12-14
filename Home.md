@@ -1,4 +1,4 @@
-### Создание обычной кнопки
+### Обычная кнопка
 
 ```cpp 
 <a href="action" class="btn btn-primary btn-lg"> <span class="network-name"> Name </span></a>
