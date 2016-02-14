@@ -9,6 +9,7 @@ glyphicon - значок рядом с кнопкой
 ```cpp 
 <a href="action" type="button" class="btn btn-primary navbar-btn"><i class="glyphicon ..."></i>Name</a>
 ```
+![](file:///E:/AnalyzeMe/1.png)
 
 ### Верхняя панель
 ```cpp 
